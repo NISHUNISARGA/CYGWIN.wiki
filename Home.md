@@ -14,7 +14,7 @@
 - cd - change directory
  
                 cd C:/Users/91910/Downloads/uvm-1.2/src
-- grep -r "String to search" path/of/directory -> used to find the text/string in a entire directory.
+- grep -r "String to search" path/of/directory -> used to find the text/string in an entire directory.
 
               grep -r "UVM_MEDIUM" uvm-1.2
  
